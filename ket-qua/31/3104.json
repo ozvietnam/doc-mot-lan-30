@@ -244,10 +244,10 @@
       "moNguonVanTay": "d08e814e12b265487ec9ca122a5e0e5a598c1461d66c6551fa6c078b76361cb6"
     },
     {
-      "id": "hs:bieu:310420:8102",
-      "nut": "bieu:310420",
+      "id": "hs:bieu:3104:8105",
+      "nut": "bieu:3104",
       "loai": "DIEU_KIEN",
-      "ve": 1,
+      "ve": 0,
       "phu": true,
       "kieu": "SO",
       "nguong": "hs:chuong:31:7401",

@@ -609,6 +609,51 @@
       "vanTay": "e4d59fe630afc19d6079cfd2fc341ccb9cb317c75b00917dff769084990d73cd"
     },
     {
+      "id": "hs:bieu:32064:8102",
+      "nut": "bieu:32064",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "thanh_phan",
+      "tap": [
+        "thuốc màu và các chế phẩm từ dioxit titan (3206.1-)",
+        "thuốc màu và các chế phẩm từ hợp chất crom (3206.20)"
+      ],
+      "daTri": true,
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Chất màu/chế phẩm có phải loại từ dioxit titan (3206.1) hoặc từ hợp chất crom (3206.20) không?",
+      "nguon": "bieu:32064#1",
+      "trich": "- Chất màu khác và các chế phẩm khác:",
+      "vanTay": "e4d59fe630afc19d6079cfd2fc341ccb9cb317c75b00917dff769084990d73cd"
+    },
+    {
+      "id": "hs:bieu:3206:8301",
+      "nut": "bieu:3206",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:32061",
+        "bieu:32064"
+      ],
+      "cach": "TRU",
+      "trich": "- Chất màu khác và các chế phẩm khác:",
+      "nguon": "bieu:32064#1",
+      "vanTay": "e4d59fe630afc19d6079cfd2fc341ccb9cb317c75b00917dff769084990d73cd"
+    },
+    {
+      "id": "hs:bieu:3206:8302",
+      "nut": "bieu:3206",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:320620",
+        "bieu:32064"
+      ],
+      "cach": "TRU",
+      "trich": "- Chất màu khác và các chế phẩm khác:",
+      "nguon": "bieu:32064#1",
+      "vanTay": "e4d59fe630afc19d6079cfd2fc341ccb9cb317c75b00917dff769084990d73cd"
+    },
+    {
       "id": "hs:bieu:320641:8101",
       "nut": "bieu:320641",
       "loai": "DIEU_KIEN",

@@ -479,6 +479,37 @@
       "vanTay": "fcf800dc98e9c89be12b8b50ee846f0ec464e4934b7f382061fc77c000576f71"
     },
     {
+      "id": "hs:bieu:330125:8102",
+      "nut": "bieu:330125",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loai_thuc_vat",
+      "tap": [
+        "cây bạc hà cay (Mentha piperita) (3301.24)"
+      ],
+      "daTri": true,
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Tinh dầu có phải của cây bạc hà cay (Mentha piperita) thuộc 3301.24 không?",
+      "nguon": "bieu:330125#1",
+      "trich": "- - Của cây bạc hà khác",
+      "vanTay": "fcf800dc98e9c89be12b8b50ee846f0ec464e4934b7f382061fc77c000576f71"
+    },
+    {
+      "id": "hs:bieu:33012:8303",
+      "nut": "bieu:33012",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:330124",
+        "bieu:330125"
+      ],
+      "cach": "TRU",
+      "trich": "- - Của cây bạc hà khác",
+      "nguon": "bieu:330125#1",
+      "vanTay": "fcf800dc98e9c89be12b8b50ee846f0ec464e4934b7f382061fc77c000576f71"
+    },
+    {
       "id": "hs:bieu:33012500:8101",
       "nut": "bieu:33012500",
       "loai": "DIEU_KIEN",

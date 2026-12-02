@@ -395,6 +395,37 @@
       "vanTay": "867a1b178d29233e37e7d0e83d4059db1aab90cfdaabc86da5e9f83dde1f46e5"
     },
     {
+      "id": "hs:bieu:33049930:8102",
+      "nut": "bieu:33049930",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "cong_dung",
+      "tap": [
+        "chế phẩm ngăn ngừa mụn trứng cá (3304.99.20)"
+      ],
+      "daTri": true,
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Sản phẩm có phải chế phẩm ngăn ngừa mụn trứng cá thuộc 3304.99.20 không?",
+      "nguon": "bieu:33049930#1",
+      "trich": "- - - Kem và dung dịch (lotion) bôi mặt hoặc bôi da khác",
+      "vanTay": "867a1b178d29233e37e7d0e83d4059db1aab90cfdaabc86da5e9f83dde1f46e5"
+    },
+    {
+      "id": "hs:bieu:330499:8303",
+      "nut": "bieu:330499",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:33049920",
+        "bieu:33049930"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Kem và dung dịch (lotion) bôi mặt hoặc bôi da khác",
+      "nguon": "bieu:33049930#1",
+      "vanTay": "867a1b178d29233e37e7d0e83d4059db1aab90cfdaabc86da5e9f83dde1f46e5"
+    },
+    {
       "id": "hs:bieu:330499:8301",
       "nut": "bieu:330499",
       "loai": "GIAI_CHONG",
